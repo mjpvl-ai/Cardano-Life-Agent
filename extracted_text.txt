@@ -1,0 +1,111 @@
+Team Name :                          Cognitive Agentic AI
+
+Team Leader Name : Jayaprakash Murugan
+
+Problem Statement :
+          Today's personalized AI assistants (Siri, Alexa, etc.) are centrally owned by corporations, leading to massive privacy violations,
+ monetization of user data without consent, and a lack of interoperable agency. Users are unable to grant a trusted, self-sovereign
+ digital assistant the authority to securely manage their personal finance, health, and identity in the decentralized web (Web3).
+Brief about the Idea:
+
+      Our idea is to create "Cardano Life Agents" , a network of self-learning AI
+      agents that act as digital life companions and personal assistants, running
+      securely on the Cardano blockchain.
+
+        ●    Each agent represents a user’s identity and preferences, evolving
+             over time through decentralized data learning.
+        ●    These agents handle digital tasks like communication, financial
+             planning, and DAO participation while preserving user privacy via
+             smart contracts.
+        ●    The ultimate goal is to make personalized AI ethically owned by the
+             user—not by corporations.
+Opportunity should be able to explain the following:
+                        How different is it from any of the other existing ideas?
+
+                        Decentralized Ownership (The Core Difference): Unlike centralized AI assistants that
+                        harvest and monetize user data, Cardano Life Agents are owned by the user. The agent's
+                        Decentralized Personality and sensitive data are stored in secure, encrypted,
+                        user-controlled memory (IPFS), guaranteeing data sovereignty.
+
+                        How will it be able to solve the problem?
+
+                        By linking the AI agent to the user's Cardano DID (Atala), the agent gains a trusted,
+                        verifiable identity. The agent executes high-value, secure tasks (like DeFi swaps or DAO
+                        votes) via Plutus Smart Contracts, ensuring all actions are transparent, auditable, and
+                        non-repudiable, while preserving user privacy.
+
+                        USP of the proposed solution
+
+                        Self-Sovereign Automation: The only truly self-sovereign AI agent capable of
+                        transaction-enabled automation (e.g., paying bills, investing) with a verifiable, on-chain
+                        audit trail of its decisions, completely separating the AI's intelligence from corporate
+                        control.(Synthesized)
+List of features offered by the solution
+
+
+               The Cardano Life Agent offers highly efficient, automated services powered by its Masumi
+               AI core:
+
+                1.    Automated Financial Management: Executing smart contract-based
+                      micro-payments, implementing user-defined investment strategies (DeFi), and
+                      ensuring budget adherence.
+                2.    Secure Communication and Scheduling: Managing correspondence and
+                      calendar appointments based on deeply learned user preferences and priorities.
+                3.    DAO/Governance Participation: Acting as a trusted proxy to vote in
+                      Decentralized Autonomous Organizations (DAOs) based on user-defined
+                      parameters, ensuring consistent participation in governance.
+                4.    Decentralized Data Learning: Continuously improving the agent's personality and
+                      decision-making by learning from secure, encrypted data streams.
+List of features offered by the solution
+Process flow diagram or Use-case diagram
+
+
+
+
+       ●   User interacts/customizes the Masumi AI Agent (Decentralized Personality).
+       ●   The Agent accesses the user's Cardano DID (Atala) to prove identity.
+       ●   The Agent executes tasks and manages data via the Smart Contract (Plutus).
+       ●   All on-chain activity is recorded on the Cardano Blockchain, and the agent
+           interacts with the External Ecosystem (DeFi, DAOs, dApps, APIs).
+Wireframes/Mock diagrams of the proposed solution
+Wireframes/Mock diagrams of the proposed solution
+Wireframes/Mock
+diagrams of the proposed
+solution
+Architecture diagram of the proposed solution
+Technologies to be used in the solution:
+
+
+        ●   Cardano/Plutus: Smart
+            Contracts , UTxO Ledger , Atala
+            PRISM (for DID).
+        ●   Masumi Network: Masumi
+            Orchestrator (Agent Manager) ,
+            Masumi AI Agent (Decentralized
+            Personality).
+        ●   Off-Chain Tools: LLM Cluster
+            (Llama/OG/OpenAI) , Secure
+            Memory (IPFS + Encrypted) ,
+            Frontend App (React +
+            TypeScript).
+Add as per the requirements for the hackathon:
+
+
+
+
+Where and how have you integrated Midnight to demonstrate the use of zero-knowledge proofs or private smart
+contracts in your project?
+
+The agent's Sensitive Personal Data (health/financial status) is stored in Secure Memory. Midnight (ZK-proofs) will be used to
+generate a zero-knowledge proof that a user meets a specific condition (e.g., "User has X savings goal met" or "User's health
+stats are normal") without revealing the underlying data to the smart contract or any requesting dApp.
+
+(Synthesis)
+
+Where and how have you used Cardano in your project to record something important (e.g., approval, final file hash, or
+payment signal)?
+
+Cardano is used for three critical, immutable records: 1. Decision Log: A hash of every high-value decision (e.g., an automated
+DAO vote, financial transaction, or policy change) executed by the agent is recorded on-chain. 2. Agent Ledger (UTxO): The
+agent's final state/ID and its transaction history. 3. Verified Identity: The agent's identity is rooted in the Atala PRISM DID.
+
